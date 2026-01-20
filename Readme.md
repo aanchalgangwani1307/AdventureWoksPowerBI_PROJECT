@@ -49,7 +49,7 @@ In Power BI Power Query:
 - Created a **Measure Table** to store KPIs and calculated measures.  
 
 📸 **Data Model Screenshot:**  
-![Data Model](https://raw.githubusercontent.com/mjshubham21/AdventureWorks_PowerBi_Project/main/images/Schema.png)  
+![Data Model](https://github.com/aanchalgangwani1307/AdventureWoksPowerBI_PROJECT/blob/main/images/Schema.png?raw=true)  
 
 ---
 
@@ -113,5 +113,5 @@ To ensure **restricted access**, I implemented **Row-Level Security** in Power B
 
 ## 📸 Screenshots
 
-![Dashboard](https://raw.githubusercontent.com/mjshubham21/AdventureWorks_PowerBi_Project/main/images/Dashboard.png)  
-![Map](https://raw.githubusercontent.com/mjshubham21/AdventureWorks_PowerBi_Project/main/images/map.png)
+![Dashboard](https://github.com/aanchalgangwani1307/AdventureWoksPowerBI_PROJECT/blob/main/images/Dashboard.png)  
+![Map](https://github.com/aanchalgangwani1307/AdventureWoksPowerBI_PROJECT/blob/main/images/map.png)
